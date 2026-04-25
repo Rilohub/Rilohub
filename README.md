@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**Rilohub/Rilohub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an engineering student interested in embedded systems, electronics, and PCB design.  
+I enjoy working on practical hardware and software projects, especially those that connect microcontrollers with real-world devices.
 
-Here are some ideas to get you started:
+## Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Expanding my knowledge in the **embedded world**
+- Improving my skills in **Altium Designer**
+- Building small projects with microcontrollers and electronic circuits
+
+## Tools and technologies
+
+- **C / Embedded C , Python**
+- **STM32 / STM32CubeIDE**
+- **Fusion**
+- Oscilloscope, multimeter, and basic lab equipment
+
+## Interests
+
+- Embedded systems
+- PCB design
+- Sensors and measurement systems
+- Hardware debugging
+
+Always looking for an opportunity to learn and improve.
